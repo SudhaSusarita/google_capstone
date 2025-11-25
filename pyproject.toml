@@ -1,0 +1,26 @@
+[project]
+name = "hr-agent-system"
+version = "1.0.0"
+description = "AI-powered HR assistant for evaluating candidate-job fit using multi-agent architecture"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic-ai>=0.0.14",
+    "pydantic-evals>=0.0.1",
+    "chromadb>=0.4.0",
+    "logfire[httpx]>=4.14.2",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+hr-agent = "agent.hr_agent:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["agent", "cli", "evaluations", "services", "metrics", "model", "tools", "test"]
+
+[tool.uv]
+# No dev dependencies for now
+
