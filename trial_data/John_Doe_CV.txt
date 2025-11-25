@@ -1,0 +1,52 @@
+Curriculum Vitae
+
+Name: John Doe
+Email: johndoe@example.com
+Phone: +44 7700 900123
+Location: Birmingham, UK
+LinkedIn: linkedin.com/in/johndoe
+GitHub: github.com/johndoe
+
+Professional Summary
+Highly skilled Full Stack Developer with 5+ years of experience designing, developing, and maintaining scalable web applications. Adept at working across front-end and back-end technologies, collaborating with cross-functional teams, and delivering high-quality solutions. Strong problem-solving skills and a passion for continuous learning.
+
+Technical Skills
+- Front-End: HTML, CSS, JavaScript, React, Angular
+- Back-End: Node.js, Python, Java
+- Databases: MySQL, PostgreSQL, MongoDB
+- Cloud Platforms: AWS, Azure
+- Tools: Git, Docker, Kubernetes, CI/CD pipelines
+- Other: RESTful APIs, GraphQL, Microservices Architecture
+
+Professional Experience
+
+Full Stack Developer | Tech Solutions Ltd | Birmingham, UK
+Jan 2021 – Present
+- Designed and implemented responsive front-end interfaces using React.
+- Developed RESTful APIs and microservices with Node.js and Python.
+- Managed SQL and NoSQL databases, ensuring optimized performance.
+- Deployed applications on AWS with Docker and Kubernetes.
+- Collaborated with product managers and designers to deliver features on time.
+- Improved application performance and security by implementing best practices.
+
+Software Engineer | Innovate Web Ltd | London, UK
+Jun 2018 – Dec 2020
+- Built scalable web applications with Angular and Java back-end.
+- Integrated third-party APIs and payment gateways.
+- Automated CI/CD pipelines for faster deployment cycles.
+- Mentored junior developers and conducted code reviews.
+
+Education
+BSc Computer Science | University of Birmingham | 2014 – 2017
+
+Certifications
+- AWS Certified Developer – Associate
+- Docker Certified Associate
+
+Projects
+- E-commerce Platform: Full-stack application with React, Node.js, and MongoDB.
+- Task Management Tool: Microservices-based app deployed on AWS.
+- Portfolio Website: Personal site showcasing projects and blogs.
+
+References
+Available upon request

@@ -1,0 +1,38 @@
+Job Description: Full Stack Developer
+
+About the Role
+We are seeking a highly skilled Full Stack Developer to join our dynamic team. The ideal candidate will be responsible for designing, developing, and maintaining scalable web applications, working across both front-end and back-end technologies. You will collaborate with cross-functional teams to deliver high-quality software solutions that meet business objectives.
+
+Key Responsibilities
+- Design, develop, and maintain web applications using modern frameworks and technologies.
+- Build responsive and user-friendly front-end interfaces.
+- Develop robust back-end services, APIs, and databases.
+- Collaborate with product managers, designers, and other developers to deliver features on time.
+- Ensure application performance, scalability, and security.
+- Write clean, maintainable, and well-documented code.
+- Troubleshoot, debug, and upgrade existing systems.
+- Stay up to date with emerging technologies and industry trends.
+
+Required Skills & Qualifications
+- Bachelor’s degree in Computer Science, Engineering, or related field (or equivalent experience).
+- Proven experience as a Full Stack Developer or similar role.
+- Strong proficiency in front-end technologies: HTML, CSS, JavaScript, React/Angular/Vue.
+- Solid experience with back-end technologies: Node.js, Python, Java, or .NET.
+- Hands-on experience with databases: SQL (MySQL/PostgreSQL) and NoSQL (MongoDB).
+- Familiarity with version control systems (Git).
+- Experience with cloud platforms (AWS, Azure, or GCP).
+- Knowledge of RESTful APIs and microservices architecture.
+- Understanding of CI/CD pipelines and DevOps practices.
+
+Preferred Qualifications
+- Experience with containerization tools (Docker, Kubernetes).
+- Knowledge of GraphQL.
+- Familiarity with testing frameworks (Jest, Mocha, Selenium).
+- Strong problem-solving and analytical skills.
+- Excellent communication and teamwork abilities.
+
+What We Offer
+- Competitive salary and benefits package.
+- Flexible working hours and remote work options.
+- Opportunities for professional growth and learning.
+- Collaborative and innovative work environment.
